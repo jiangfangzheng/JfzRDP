@@ -24,7 +24,7 @@ namespace JfzRdp
 
             var titleLabel = new Label
             {
-                Text = "异想家RDP远程桌面管理 v2.0",
+                Text = "异想家RDP远程桌面管理 v2.1",
                 AutoSize = true,
                 Location = new Point(20, 20)
             };

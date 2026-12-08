@@ -66,7 +66,7 @@ namespace JfzRdp
         {
             AutoScaleMode = AutoScaleMode.None;
             Font = SystemFonts.MessageBoxFont;
-            Text = "异想家RDP远程桌面管理 v2.0";
+            Text = "异想家RDP远程桌面管理 v2.1";
             StartPosition = FormStartPosition.CenterScreen;
 
             try
@@ -86,6 +86,7 @@ namespace JfzRdp
             {
                 FormBorderStyle = FormBorderStyle.Sizable;
                 MaximizeBox = true;
+                MinimumSize = new Size(640, 480);
                 WindowState = FormWindowState.Maximized;
             }
             else
